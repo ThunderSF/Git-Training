@@ -6,4 +6,4 @@ This file is used in the merge conflict lab. Everyone edits the same line on pur
 
 ## Tips
 
-- TODO: replace this line with your tip
+Always give clear detailed prompt with guardrails for a good AI response.
